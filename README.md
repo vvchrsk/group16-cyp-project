@@ -4,9 +4,9 @@
 In this project, we investigated whether Molecular Foundation Models can predict CYP inhibition, a phenomenon crucial to drug discovery. We first evaluated baseline models, including Atom-JEPA \cite{AtopJEPA}, RDKit MLP, Morgan MLP, Morgan RDKit MLP, and Morgan RDKit LightGBM, across two separate tasks: regression (predicting pIC50 for CYP1A2, CYP2C9, CYP2D6, and CYP3A4) and classification (predicting time-dependent inhibition, TDI, for CYP2D6 and CYP3A4). Following an initial assessment of model architectures and relative performance, we selected Morgan RDKit LightGBM for deeper investigation, tuning its hyperparameters with Optuna alongside manual adjustments and evaluating it on the regression and classification tasks. We also compared these results against ChemBERTa-2 as a SMILES-based baseline across scaffold-based test splits. In our evaluations, 3D structural representations from Atom-JEPA achieved the strongest generalization on unseen test scaffolds, reaching 0.7287 macro-ST-RAE in regression and 0.2393 macro-MCC (with its MLP-norm variant) in TDI classification, whereas 1D/2D approaches such as LightGBM (0.1788 macro-MCC), MLP 2D, and ChemBERTa-2 (0.169 macro-MCC, best with fine tuning as opposed to frozen) experienced larger drops on novel scaffolds. 
 
 ## Our Team
-Sherin Khalil (s260387)
-Dlovan Mohamad (s260384)
-Leonor Ribeiro (s263488)
+Sherin Khalil (s260387),
+Dlovan Mohamad (s260384),
+Leonor Ribeiro (s263488),
 Vera Vecherskaia (s263709)
 
 ## Our Additions and Experiments
